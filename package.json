@@ -17,5 +17,14 @@
     "devDependencies": {
         "@tauri-apps/cli": "^2.0.0",
         "vite": "^6.4.2"
-    }
+    },
+    "author": {
+        "name": "oliverjessner",
+        "url": "https://oliverjessner.at"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/oliverjessner/KontenWerk/"
+    },
+    "homepage": "https://oliverjessner.at/knotenwerk",
 }
